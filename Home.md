@@ -1,0 +1,1 @@
+![](https://github.com/ecs-emanuel/Don-t-Starve-Balance-Tweaks/blob/main/preview.jpg)
